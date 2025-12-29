@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bright Interior Studio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #f9f9f9; color: #333; }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 28px; }
+    header p { margin-top: 8px; font-size: 16px; }
+
+    .container { padding: 40px 20px; max-width: 1100px; margin: auto; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .hero h2 { font-size: 32px; }
+    .hero p { font-size: 18px; }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 24px;
+      background: #25D366;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .services {
+      margin-top: 50px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+
+    .card h3 { margin-bottom: 10px; }
+
+    .about {
+      margin-top: 50px;
+      background: #fff;
+      padding: 30px;
+      border-radius: 8px;
+    }
+
+    .contact {
+      margin-top: 50px;
+      text-align: center;
+    }
+
+    footer {
+      margin-top: 60px;
+      background: #222;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .hero h2 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Bright Interior Studio</h1>
+  <p>Modern & Affordable Interior Design</p>
+</header>
+
+<div class="container">
+
+  <section class="hero">
+    <h2>We Design Beautiful Spaces</h2>
+    <p>Homes • Offices • Shops • Restaurants</p>
+    <a class="btn" href="https://wa.me/919999999999">WhatsApp Us</a>
+  </section>
+
+  <section class="services">
+    <div class="card">
+      <h3>Home Interiors</h3>
+      <p>Modern and space-saving interior solutions for homes.</p>
+    </div>
+    <div class="card">
+      <h3>Office Design</h3>
+      <p>Professional designs to boost productivity and style.</p>
+    </div>
+    <div class="card">
+      <h3>Renovation</h3>
+      <p>Upgrade your existing space with smart redesigns.</p>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>Why Choose Us?</h2>
+    <p>
+      We provide high-quality interior design at affordable prices.
+      Our team focuses on clean designs, timely delivery, and customer satisfaction.
+    </p>
+  </section>
+
+  <section class="contact">
+    <h2>Get a Free Consultation</h2>
+    <p>Call or WhatsApp us today</p>
+    <a class="btn" href="https://wa.me/919999999999">Contact Now</a>
+  </section>
+
+</div>
+
+<footer>
+  © 2025 Bright Interior Studio. All rights reserved.
+</footer>
+
+</body>
+</html>
